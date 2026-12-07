@@ -42,14 +42,24 @@ These packages provide instance maps grouped by region or expansion.
 | Legion | [Atlas Legion](https://www.curseforge.com/wow/addons/atlas-legion) |
 | Battle for Azeroth | [Atlas Battle for Azeroth](https://www.curseforge.com/wow/addons/atlas-battle-for-azeroth) |
 | Shadowlands | [Atlas Shadowlands](https://www.curseforge.com/wow/addons/atlas-shadowlands) |
+| Dragonflight | [Atlas Dragonflight](https://www.curseforge.com/wow/addons/atlas-dragonflight) |
+| The War Within | [Atlas The War Within](https://www.curseforge.com/wow/addons/atlas-the-war-within) |
+| Midnight | [Atlas Midnight](https://www.curseforge.com/wow/addons/atlas-midnight) |
 
 ### Looking for Atlas Classic WoW?
 
-Atlas Kalimdor & Eastern Kingdoms was previously named “Atlas Classic WoW.”
+**Atlas Kalimdor & Eastern Kingdoms** was previously named “Atlas Classic WoW.”
 
 The new name identifies its map content more clearly and avoids confusion with specific WoW clients. The CurseForge project URL still contains `atlas-classicwow`; it links to the same project.
 
 If you want Kalimdor and Eastern Kingdoms instance maps, this is the package to choose. Select a release compatible with your WoW client.
+
+### Looking for **"Forever"** version of Atlas?
+
+The official **Atlas** addon and relative map modules were made to support multiple WoW game versions. You don't need to look for a retail, clalssic, or forever version of Atlas. 
+
+For players who are interested in **Atlas** for **Forever**, install **Atlas** and **Atlas Kalimdor and Eastern Kingdoms**. Additionally, you might also be interested in plug-ins like **Atlas Transportation**, **Atlas Battlegrounds**, etc.
+
 
 ## Additional Map Plugins
 
